@@ -7,6 +7,20 @@
 #
 # Fields: file (required) / caption (required) / date / alt (screen readers; falls back to caption)
 
+- file: 11.jpg
+  date: "2019"
+  alt: Sailboats racing in the All Japan Intercollegiate Championship
+  caption: All Japan Intercollegiate Championship.
+
+- file: 12.jpg
+  alt: Sailboats racing on Lake Biwa
+  caption: Sailing on Lake Biwa.
+
+- file: 13.jpg
+  date: "2018"
+  alt: Snipe-class sailors competing in the All Japan Championship
+  caption: Snipe Class All Japan Championship.
+
 - file: 01.jpg
   date: "2023.08"
   alt: Stars and a bright planet above the lights of a town
